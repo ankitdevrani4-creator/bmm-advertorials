@@ -4,6 +4,12 @@
 # Cloudflare Wrangler cache / auth
 .wrangler/
 
+# V2 / V3 page variants — kept locally for Cloudflare deploys, not tracked in repo
+*-v2-standalone.html
+*-v3-standalone.html
+*-v2/
+*-v3/
+
 # OS cruft
 .DS_Store
 Thumbs.db
