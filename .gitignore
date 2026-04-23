@@ -1,0 +1,19 @@
+# Local Claude Code config
+.claude/
+
+# Cloudflare Wrangler cache / auth
+.wrangler/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Temp files
+*.log
+*.tmp
+.tmp_*
